@@ -1,7 +1,8 @@
 # StellarTide — profile
 
 Personal profile site (EN / 中文), deployed to GitHub Pages at
-<https://luochang212.github.io/profile/> on push to `main`.
+<https://www.luochang.ink/profile/> on push to `main`
+(the old luochang212.github.io URLs redirect there).
 
 ## Build
 
