@@ -6,7 +6,6 @@ pagination:
   pagerSize: 5
 theme: [hugo-PaperMod]
 
-enableInlineShortcodes: true
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
@@ -14,7 +13,6 @@ buildExpired: false
 disableKinds: [taxonomy, term]
 enableEmoji: true
 pygmentsUseClasses: true
-mainsections: ["posts", "papermod"]
 
 minify:
   disableXML: true
@@ -24,10 +22,6 @@ languages:
   en:
     label: "en"
     weight: 1
-    taxonomies:
-      category: FRcategories
-      tag: FRtags
-      series: FRseries
     menu:
       main:
         - name: Now
@@ -71,10 +65,6 @@ languages:
   zh:
     label: "zh"
     weight: 2
-    taxonomies:
-      category: FAcategories
-      tag: FAtags
-      series: FAseries
     menu:
       main:
         - name: 本手
@@ -156,14 +146,14 @@ params:
   #     hiddenInList: true # hide on list pages and home
   #     hiddenInSingle: true # hide on single page
 
-  # fuseOpts:
-  #     isCaseSensitive: false
-  #     shouldSort: true
-  #     location: 0
-  #     distance: 1000
-  #     threshold: 0.4
-  #     minMatchCharLength: 0
-  #     keys: ["title", "permalink", "summary", "content"]
+  # Search (client-side, theme: assets/js/fastsearch.js + layouts/index.json).
+  # All keys optional; shown values are the defaults.
+  # search:
+  #   fields: ["title", "tags", "content"]  # indexed fields; title & permalink always included
+  #   contentLength: 0                      # cap indexed content, characters; 0 = full
+  #   limit: 20                             # max results rendered; 0 = all
+  #   fuzzy: true                           # typo-tolerant matching on title/tag words
+  #   casesensitive: false
 
 markup:
   goldmark:
