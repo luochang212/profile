@@ -1,11 +1,6 @@
 ---
-summary: introduction
----
-
----
-
-<center><p style="font-size: 32px;"><b>About</b></p></center>
-
+title: About
+description: "About StellarTide — an algorithm engineer interested in deep learning, recommendation systems, and LLM applications."
 ---
 
 **Be a mature yet idealistic man**

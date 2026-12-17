@@ -1,0 +1,12 @@
+{{- /*
+  Shared linked image markup for gallery entries and the `pic` shortcode.
+  `src` must be relative to the site root WITHOUT a leading slash, so absURL
+  prepends the full baseURL (including the /profile/ subpath).
+*/ -}}
+{{- $src := .src -}}
+{{- $link := .link -}}
+{{- $title := .title -}}
+{{- if or (not $src) (not $link) (not $title) -}}
+  {{- errorf "linked-image: src, link and title are required (src=%q link=%q title=%q)" $src $link $title -}}
+{{- end -}}
+<a href="{{ $link }}" target="_blank" rel="noopener noreferrer"><img src="{{ $src | absURL }}" alt="{{ $title }}" title="{{ $title }}" loading="lazy" decoding="async"></a>

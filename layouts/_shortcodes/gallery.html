@@ -1,0 +1,16 @@
+{{- /*
+  Render a gallery section from data/picks.yaml.
+  Usage: {{< gallery "books" >}}
+*/ -}}
+{{- $key := .Get 0 -}}
+{{- $items := index hugo.Data.picks $key -}}
+{{- if not $items -}}
+  {{- errorf "gallery: no picks data for %q" $key -}}
+{{- end -}}
+{{- $classes := dict "books" "book-gallery" "music" "music-gallery" "creators" "music-gallery" -}}
+{{- $class := index $classes $key | default "music-gallery" -}}
+<div class="{{ $class }}">
+{{- range $items }}
+  {{- partial "linked-image.html" . }}
+{{- end }}
+</div>

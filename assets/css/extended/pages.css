@@ -1,0 +1,6 @@
+/* Content pages render their title via front matter (semantic <h1>).
+   Match the centered display heading previously written as inline HTML. */
+.post-single .post-title {
+  font-size: 32px;
+  text-align: center;
+}
