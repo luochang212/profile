@@ -66,7 +66,10 @@ See: [GitHub Repositories](https://github.com/luochang212?tab=repositories&q=&ty
 
 - [tsp-route](https://github.com/luochang212/tsp-route): Travel route planning (TSP) using Google `OR-Tools`
 - [card-magic-mcp](https://github.com/luochang212/card-magic-mcp): An MCP Server for [Chico & Dico's Card Magic](https://www.luochang.ink/posts/chico_and_dico/)
+- [ark-project](https://github.com/luochang212/ark-project): 方舟计划, an offline family emergency supply planning tool that generates shopping lists and daily meal plans
 
 #### 7. Tools
 
 - [skill-zoo](https://github.com/luochang212/skill-zoo): One-stop agent skill management tool
+- [adr-kit](https://github.com/luochang212/adr-kit): Architecture Decision Records (ADRs) tool for AI coding assistants
+- [zcode-autoresearch](https://github.com/luochang212/zcode-autoresearch): A ZCode plugin for autonomous experiment loops

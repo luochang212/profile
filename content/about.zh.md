@@ -66,7 +66,10 @@ summary: introduction
 
 - [tsp-route](https://github.com/luochang212/tsp-route)：使用谷歌 `OR-Tools` 做旅行路径规划（TSP）
 - [card-magic-mcp](https://github.com/luochang212/card-magic-mcp)：为 [Chico & Dico](https://www.luochang.ink/posts/chico_and_dico/) 的纸牌魔术写的 MCP Server
+- [ark-project](https://github.com/luochang212/ark-project)：方舟计划，一款可离线使用的家庭应急物资规划工具，生成采购清单和每日餐单
 
 #### 7）工具
 
 - [skill-zoo](https://github.com/luochang212/skill-zoo)：一站式 Agent 技能管理工具
+- [adr-kit](https://github.com/luochang212/adr-kit)：面向 AI 编程助手的架构决策记录 (ADR) 工具
+- [zcode-autoresearch](https://github.com/luochang212/zcode-autoresearch)：ZCode 自主实验循环插件

@@ -51,14 +51,12 @@ languages:
             url: https://luochang212.github.io
 
       socialIcons:
-        - name: "x"
-          url: "https://x.com/_stellar_tide"
         - name: "GitHub"
           url: "https://github.com/luochang212"
         - name: "zhihu"
           url: "https://www.zhihu.com/people/Fashionable"
         - name: "wechat"
-          url: "https://luochang212.github.io/images/wechat.jpg"
+          url: "https://mp.weixin.qq.com/s/r27iCI7rFCDnVWzkbOO0RQ"
         - name: "bilibili"
           url: "https://space.bilibili.com/1039888710"
 
@@ -95,14 +93,12 @@ languages:
             url: https://luochang212.github.io
 
       socialIcons:
-        - name: "x"
-          url: "https://x.com/_stellar_tide"
         - name: "GitHub"
           url: "https://github.com/luochang212"
         - name: "zhihu"
           url: "https://www.zhihu.com/people/Fashionable"
         - name: "wechat"
-          url: "https://luochang212.github.io/images/wechat.jpg"
+          url: "https://mp.weixin.qq.com/s/r27iCI7rFCDnVWzkbOO0RQ"
         - name: "bilibili"
           url: "https://space.bilibili.com/1039888710"
 
