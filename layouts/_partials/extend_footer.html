@@ -1,0 +1,15 @@
+{{- /* Bilibili embeds (Now page): reveal the player and drop the loading
+       placeholder once the frame has loaded; hide the frame on error.
+       Markup contract: iframe.bili-embed preceded by the placeholder div. */ -}}
+<script>
+    document.querySelectorAll("iframe.bili-embed").forEach(function (frame) {
+        frame.addEventListener("load", function () {
+            frame.style.zIndex = "10";
+            var placeholder = frame.previousElementSibling;
+            if (placeholder) placeholder.style.display = "none";
+        });
+        frame.addEventListener("error", function () {
+            frame.style.display = "none";
+        });
+    });
+</script>

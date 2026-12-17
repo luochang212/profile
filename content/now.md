@@ -15,12 +15,11 @@ summary: recommendation
     <div style="margin-bottom: 8px; font-weight: bold;">Loading video...</div>
   </div>
 
-  <iframe 
+  <iframe
+    class="bili-embed"
     title="The Never-Ending Summer"
     src="//player.bilibili.com/player.html?bvid=BV1js411H733&page=1&high_quality=1&danmaku=0&muted=1"
     allowfullscreen="true"
-    onload="this.style.zIndex='10'; this.previousElementSibling.style.display='none';"
-    onerror="this.style.display='none';"
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; overflow: hidden; border: none;">
   </iframe>
 </div>
