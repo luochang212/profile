@@ -22,7 +22,7 @@ minify:
 
 languages:
   en:
-    languageName: "en"
+    label: "en"
     weight: 1
     taxonomies:
       category: FRcategories
@@ -68,8 +68,8 @@ languages:
         - name: "bilibili"
           url: "https://space.bilibili.com/1039888710"
 
-  cn:
-    languageName: "cn"
+  zh:
+    label: "zh"
     weight: 2
     taxonomies:
       category: FAcategories
