@@ -25,7 +25,7 @@
         {{- $v := "" -}}
         {{- if eq $f "content" -}}
             {{- $v = $page.Plain | htmlUnescape -}}
-            {{- if gt $maxContent 0 }}{{ $v = substr $v 0 $maxContent }}{{ end -}}
+            {{- if gt $maxContent 0 }}{{ $v = strings.Trunc $maxContent $v }}{{ end -}}
         {{- else if eq $f "summary" -}}
             {{- $v = $page.Summary | plainify | htmlUnescape -}}
         {{- else if eq $f "description" -}}
