@@ -57,19 +57,26 @@
                 
                 {{- if (not site.Params.disableLangToggle) }}
                     {{- $lang := .Lang}}
+                    {{- $page := . }}
                     {{- with site.Home.Translations }}
                     {{- $separator := or $label_text (not site.Params.disableThemeToggle)}}
                     {{- if $separator }}<span class="nav-sep">|</span>{{ end }}
                     <ul class="lang-menu">
                         {{- range . -}}
                         {{- if ne $lang .Lang }}
+                        {{- $target := . }}
+                        {{- range $page.Translations }}
+                        {{- if eq .Lang $target.Lang }}
+                        {{- $target = . }}
+                        {{- end }}
+                        {{- end }}
                         <li>
-                            <a href="{{- .Permalink -}}" title="{{ .Language.Params.languageAltTitle | default (.Language.Label | emojify) | default (.Lang | title) }}"
-                                aria-label="{{ .Language.Label | default (.Lang | title) }}">
-                                {{- if (and site.Params.displayFullLangName (.Language.Label)) }}
-                                {{- .Language.Label | emojify -}}
+                            <a href="{{- $target.Permalink -}}" title="{{ $target.Language.Params.languageAltTitle | default ($target.Language.Label | emojify) | default ($target.Lang | title) }}"
+                                aria-label="{{ $target.Language.Label | default ($target.Lang | title) }}">
+                                {{- if (and site.Params.displayFullLangName ($target.Language.Label)) }}
+                                {{- $target.Language.Label | emojify -}}
                                 {{- else }}
-                                {{- .Lang | title -}}
+                                {{- $target.Lang | title -}}
                                 {{- end -}}
                             </a>
                         </li>
