@@ -1,0 +1,9 @@
+{{- /*
+  Linked gallery image. src must be relative to the site root WITHOUT a
+  leading slash, so absURL prepends the full baseURL (including the /profile/
+  subpath) — same mechanism as the profileMode avatar. A leading slash would
+  resolve against the domain root and 404 under the project Pages subpath.
+  Usage: {{< pic src="images/books/s123.jpg" link="https://..." title="书名" >}}
+*/ -}}
+{{- $title := .Get "title" -}}
+<a href="{{ .Get "link" }}" target="_blank" rel="noopener noreferrer"><img src="{{ .Get "src" | absURL }}" alt="{{ $title }}" title="{{ $title }}"></a>
