@@ -20,72 +20,87 @@ minify:
 
 languages:
   en:
-    title: StellarTide
-    label: "English"
-    locale: en-US
+    label: "en"
     weight: 1
     menu:
       main:
         - name: Now
-          url: now/
+          url: now
           weight: 1
         - name: Picks
-          url: picks/
+          url: picks
           weight: 2
         - name: About
-          url: about/
+          url: about
           weight: 3
 
     params:
-      description: "Personal profile of StellarTide — an algorithm engineer interested in deep learning, recommendation systems, and LLM applications."
       defaultTheme: auto
       profileMode:
         enabled: true
         title: StellarTide
         subtitle: "🌊 Where StellarTide meet infinite possibilities ✨"
         imageUrl: "avatar.webp"
-        imageTitle: "StellarTide avatar"
+        imageTitle: ProfileMode image
         imageWidth: 125
         imageHeight: 125
         buttons:
           - name: About Me
-            url: about/
+            url: about
           - name: Blog
             url: https://luochang212.github.io
 
+      socialIcons:
+        - name: "GitHub"
+          url: "https://github.com/luochang212"
+        - name: "zhihu"
+          url: "https://www.zhihu.com/people/Fashionable"
+        - name: "wechat"
+          url: "https://mp.weixin.qq.com/s/r27iCI7rFCDnVWzkbOO0RQ"
+        - name: "bilibili"
+          url: "https://space.bilibili.com/1039888710"
+
   zh:
-    title: 星汐引力
-    label: "中文"
-    locale: zh-CN
+    label: "zh"
     weight: 2
     menu:
       main:
         - name: 本手
-          url: now/
+          url: now
           weight: 1
         - name: 妙手
-          url: picks/
+          url: picks
           weight: 2
         - name: 俗手
-          url: about/
+          url: about
           weight: 3
 
     params:
-      description: "星汐引力（StellarTide）的个人主页：算法工程师，关注深度学习、推荐算法与大模型应用。"
+      languageAltTitle: Chinese
       defaultTheme: auto
       profileMode:
         enabled: true
         title: 星汐引力
         subtitle: "😴 推枕惘然不见，但空江，月明千里 🌙"
         imageUrl: "avatar.webp"
-        imageTitle: "星汐引力头像"
+        imageTitle: ProfileMode image
         imageWidth: 125
         imageHeight: 125
         buttons:
           - name: 关于我
-            url: about/
+            url: about
           - name: 博客
             url: https://luochang212.github.io
+
+      socialIcons:
+        - name: "GitHub"
+          url: "https://github.com/luochang212"
+        - name: "zhihu"
+          url: "https://www.zhihu.com/people/Fashionable"
+        - name: "wechat"
+          url: "https://mp.weixin.qq.com/s/r27iCI7rFCDnVWzkbOO0RQ"
+        - name: "bilibili"
+          url: "https://space.bilibili.com/1039888710"
 
 outputs:
   home:
@@ -94,18 +109,10 @@ outputs:
     - JSON
 
 params:
+  env: production # to enable google analytics, opengraph, twitter-cards and schema.
+  description: "星汐引力的个人主页"
   author: StellarTide
   # author: ["Me", "You"] # multiple authors
-
-  socialIcons:
-    - name: "GitHub"
-      url: "https://github.com/luochang212"
-    - name: "zhihu"
-      url: "https://www.zhihu.com/people/Fashionable"
-    - name: "wechat"
-      url: "https://mp.weixin.qq.com/s/r27iCI7rFCDnVWzkbOO0RQ"
-    - name: "bilibili"
-      url: "https://space.bilibili.com/1039888710"
 
   defaultTheme: auto
   disableThemeToggle: false

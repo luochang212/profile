@@ -20,16 +20,6 @@ has since been raised locally to 0.158.0).
   `templates/_funcs/main-section-pages.html`).
 - **CSS bundling** refactored into a cached partial
   (`templates/stylesheet.html`, called via `partialCached` from head.html).
-- **Language switcher**: `_partials/header.html` links to the current page's
-  translation in the target language (falling back to that language's home
-  page), instead of always linking to the translated home page via
-  `site.Home.Translations`.
-- **Anchor handler hardening**: `_partials/footer.html` looks up fragments
-  with `getElementById` (escaping-safe), falls back to native navigation when
-  the target is missing, drops deprecated `substr`, and replaces `#top` with
-  `location.pathname + location.search` instead of `" "`.
-- **JSON-LD dates**: `templates/schema_json.html` omits `datePublished` /
-  `dateModified` when Hugo's dates are zero instead of emitting `0001-01-01`.
 - **Perf / a11y**: debounced menu-scroll persistence, rAF-throttled
   top-link, focus management for anchors, `fetchpriority`/`decoding` on
   covers and content images, intrinsic width/height for content images.
@@ -38,14 +28,12 @@ has since been raised locally to 0.158.0).
 
 ## Sync strategy
 
-There is none yet — updating upstream means manual re-porting. Current
-decision: keep the vendored fork as-is and document local edits here; revisit
-before the next major Hugo or PaperMod upgrade. Options, in order of effort:
+There is none yet — updating upstream means manual re-porting. Options, in
+order of effort:
 
-1. Reset this directory to upstream and move local changes into **site-level
-   overrides** (`layouts/`, `assets/` at repo root shadow theme paths),
-   keeping only unavoidable in-place edits documented here (not currently the
-   state of this directory).
+1. Keep this directory pristine and put local changes in **site-level
+   overrides** (`layouts/`, `assets/` at repo root shadow theme paths);
+   remaining in-place edits get documented here.
 2. Fork PaperMod on GitHub, push the local state as a branch with the base
    upstream commit recorded, merge upstream from there.
 

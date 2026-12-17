@@ -62,12 +62,9 @@
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
-            const id = this.getAttribute("href").slice(1);
-            const target = document.getElementById(decodeURIComponent(id));
-            if (!target) {
-                return;
-            }
             e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
                 target.scrollIntoView({
                     behavior: "smooth"
@@ -82,7 +79,7 @@
             }
             target.focus({ preventScroll: true });
             if (id === "top") {
-                history.replaceState(null, null, location.pathname + location.search);
+                history.replaceState(null, null, " ");
             } else {
                 history.pushState(null, null, `#${id}`);
             }

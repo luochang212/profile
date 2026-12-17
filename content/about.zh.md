@@ -1,6 +1,11 @@
 ---
-title: 俗手
-description: "关于星汐引力：算法工程师，关注深度学习、推荐算法与大模型应用，以及开源项目。"
+summary: introduction
+---
+
+---
+
+<center><p style="font-size: 32px;"><b>俗手</b></p></center>
+
 ---
 
 **做一个成熟但理想主义的人**

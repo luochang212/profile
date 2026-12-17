@@ -1,6 +1,11 @@
 ---
-title: 本手
-description: "本手：星汐引力最近在听、在看的，从《永不完结的夏天》开始。"
+summary: recommendation
+---
+
+---
+
+<center><p style="font-size: 32px;"><b>本手</b></p></center>
+
 ---
 
 ### 永不完结的夏天

@@ -1,6 +1,11 @@
 ---
-title: Now
-description: "Now: what StellarTide is listening to and watching, starting with The Never-Ending Summer."
+summary: recommendation
+---
+
+---
+
+<center><p style="font-size: 32px;"><b>Now</b></p></center>
+
 ---
 
 ### The Never-Ending Summer
