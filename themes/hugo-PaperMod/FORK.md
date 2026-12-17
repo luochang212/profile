@@ -1,0 +1,40 @@
+# Fork notes
+
+This directory is a **vendored, locally modified fork** of
+[hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod), committed
+directly into this repo (no submodule, no fork remote). The exact upstream
+base commit was not recorded at vendoring time; the tree corresponds to the
+upstream generation that required Hugo ≥ 0.146.0 (theme.toml `min_version`
+has since been raised locally to 0.158.0).
+
+## Local modifications on top of upstream
+
+- **Search**: Fuse.js removed (`assets/js/fuse.basic.min.js` deleted);
+  `assets/js/fastsearch.js` is a dependency-free client-side engine (weighted
+  exact matching + typo-tolerant fallback), configured via `params.search`
+  with legacy `params.fuseOpts` keys partially honored. `layouts/index.json`
+  builds a configurable per-language index.
+- **Hugo 0.158+ API migration**: `.Language.LanguageDirection` →
+  `.Language.Direction`, min-version floor raised, templates moved to the
+  newer layout primitives (`templates/stylesheet.html`,
+  `templates/_funcs/main-section-pages.html`).
+- **CSS bundling** refactored into a cached partial
+  (`templates/stylesheet.html`, called via `partialCached` from head.html).
+- **Perf / a11y**: debounced menu-scroll persistence, rAF-throttled
+  top-link, focus management for anchors, `fetchpriority`/`decoding` on
+  covers and content images, intrinsic width/height for content images.
+- Theme `.github/` and README reflect the local floor; they are inert in
+  this repo (GitHub reads only the root `.github/`).
+
+## Sync strategy
+
+There is none yet — updating upstream means manual re-porting. Options, in
+order of effort:
+
+1. Keep this directory pristine and put local changes in **site-level
+   overrides** (`layouts/`, `assets/` at repo root shadow theme paths);
+   remaining in-place edits get documented here.
+2. Fork PaperMod on GitHub, push the local state as a branch with the base
+   upstream commit recorded, merge upstream from there.
+
+When touching this directory, update this file with what changed and why.
